@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2>Gallery gambar</h2>
+<div class="row">
+  <div class="col-md-4 mb-3">
+    <img src="{% static 'images/1WhatsApp Image 2026-01-07 at 19.40.51.jpeg' %}" class="img-fluid" alt="Poster">
+  </div>
+  <div class="col-md-4 mb-3">
+    <!-- <img src="{% static 'profileApp/img/foto2.jpg' %}" class="img-fluid" alt="Foto 2"> -->
+    <img src="{% static 'images/2WhatsApp Image 2026-01-07 at 19.40.5.jpeg' %}" class="img-fluid" alt="Poster">
+  </div>
+  <div class="col-md-4 mb-3">
+    <!-- <img src="{% static 'profileApp/img/foto3.jpg' %}" class="img-fluid" alt="Foto 3"> -->
+    <img src="{% static 'images/3WhatsApp Image 2026-01-07 at 19.40.52.jpeg' %}" class="img-fluid" alt="Poster">
+  </div>
+</div>
+
+{% endblock %}
